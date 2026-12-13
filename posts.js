@@ -1356,6 +1356,7 @@ window.POSTS = [
       <p class="vault-lead">예랑이랑 홀 후보 고를 때 얘기했던 순간을 질문지로 만들었어요.</p>
       <p>준비물 : 종이 2장, 펜</p>
       <figure class="inline-figure inline-figure--shot"><div class="inline-figure__img"><img src="images/hall-criteria-sheet.png" alt="내 동그라미 빈 시트" loading="lazy" /></div></figure>
+      <p style="text-align:center"><a class="btn btn--line" style="text-decoration:none" href="images/hall-criteria-sheet.png" download="홀 기준 질문지 시트.png">이미지 다운받기 <span class="btn__arrow"></span></a></p>
 
       <h3><span style="white-space:nowrap">STEP 0</span>몸풀기 · 각자 1순위 고르기</h3>
       <div class="vault-sum"><p>홀 분위기 · 견적 · 식사 · 주차·교통 · 착석 인원 · 하객 동선 · 날짜·시간대</p></div>
@@ -1402,6 +1403,7 @@ window.POSTS = [
         <li>결과 : 일요일 오후로 보니 둘 다 지켜졌어요 → 더채플앳청담 커티지홀</li>
       </ul>
       <figure class="inline-figure inline-figure--shot"><div class="inline-figure__img"><img src="images/hall-criteria-example.png" alt="쪼맹네 동그라미 예시" loading="lazy" /></div></figure>
+      <p style="text-align:center"><a class="btn btn--line" style="text-decoration:none" href="images/hall-criteria-example.png" download="쪼맹네 동그라미 예시.png">이미지 다운받기 <span class="btn__arrow"></span></a></p>
 
       <h3 class="is-plain">제가 본 웨딩홀 견적</h3>
       <ul class="vault-list">
