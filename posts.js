@@ -1334,6 +1334,94 @@ window.POSTS = [
     `,
   },
   {
+    slug: "wedding-hall-criteria",
+    category: "hall",
+    categoryLabel: "웨딩홀",
+    series: "웨딩홀 (8)",
+    title: "예랑이랑 홀 후보\n고를 때 질문지",
+    subtitle: "홀 기준 질문지 (+웨딩홀 견적 4곳)",
+    excerpt: "결혼 준비하다 <mark>말도 안 하고 혼자 포기한 순간, 있으셨나요?</mark>",
+    excerptHtml: "결혼 준비하다<br /><mark>말도 안 하고 혼자 포기한 순간</mark>, 있으셨나요?",
+    date: "2026.12.13",
+    readTime: "3 min",
+    image: "images/hall-criteria-example.png",
+    imageAlt: "쪼맹네 동그라미 예시",
+    file: {
+      name: "홀 기준 질문지",
+      desc: "내 동그라미 그리기 · 동그라미 바꿔보기 · 우리 동그라미 완성 · 웨딩홀 견적 4곳",
+      url: "#",
+    },
+    vaultLabel: "자료",
+    vault: `
+      <p class="vault-lead">예랑이랑 홀 후보 고를 때 얘기했던 순간을 질문지로 만들었어요.</p>
+      <p>준비물 : 종이 2장, 펜</p>
+      <figure class="inline-figure inline-figure--shot"><div class="inline-figure__img"><img src="images/hall-criteria-sheet.png" alt="내 동그라미 빈 시트" loading="lazy" /></div></figure>
+
+      <h3><span style="white-space:nowrap">STEP 0</span>몸풀기 · 각자 1순위 고르기</h3>
+      <div class="vault-sum"><p>홀 분위기 · 견적 · 식사 · 주차·교통 · 착석 인원 · 하객 동선 · 날짜·시간대</p></div>
+      <ul class="vault-list">
+        <li>내 1순위에 ○</li>
+        <li>상대 1순위일 것 같은 데에 ☆</li>
+      </ul>
+
+      <h3><span style="white-space:nowrap">STEP 1</span>내 동그라미 그리기 · 혼자, 서로 안 보고</h3>
+      <ul class="vault-list">
+        <li><b>안쪽 원</b> : 절대 양보 못 하는 것 (1~2개만!)</li>
+        <li><b>바깥 원</b> : 맞출 수 있는 것 (많을수록 좋아요)</li>
+      </ul>
+      <p class="vault-note"><b>이것도 적어도 돼요</b>✦ 비쌀 것 같아서 미리 뺀 홀<br />✦ 내 욕심 같아서 말 안 한 것<br />✦ '다음에' 하고 미뤄둔 얘기<br />✦ 이미 정했지만 마음에 걸리는 것</p>
+
+      <h3><span style="white-space:nowrap">STEP 2</span>동그라미 바꿔보기 · 같이</h3>
+      <p>질문은 딱 3개</p>
+      <div class="vault-sum">
+        <ol>
+          <li><span>01</span>"이게 왜 안쪽에 있어?"</li>
+          <li><span>02</span>"바깥에 적은 건 어디까지 괜찮아?"</li>
+          <li><span>03</span>"우리 둘 다 괜찮은 건 뭐야?"</li>
+        </ol>
+      </div>
+      <div class="vault-tip">
+        <p class="vault-tip__label">💘 룰!</p>
+        <p>한 사람씩 말하기. 듣는 사람은 끝까지 듣고 "그렇구나" 먼저!</p>
+      </div>
+
+      <h3><span style="white-space:nowrap">STEP 3</span>우리 동그라미 완성</h3>
+      <div class="vault-sum">
+        <ol>
+          <li><span>01</span><b>가운데 (꼭 지킬 것)</b> : 나 ____ / 예랑 ____</li>
+          <li><span>02</span><b>바깥 (맞추기로 한 것)</b> : ____</li>
+          <li><span>03</span><b>이 기준으로 다시 볼 홀</b> : ____</li>
+        </ol>
+      </div>
+
+      <h3 class="is-plain">쪼맹네 동그라미 (예시)</h3>
+      <ul class="vault-list">
+        <li>가운데 : 나 홀 분위기 / 예랑 예산</li>
+        <li>바깥 : 나 '밝고 따뜻한 분위기 홀까지는 괜찮아' / 예랑 '정해둔 예산 안이면 괜찮아'</li>
+        <li>둘 다 바깥 : 토요일 점심 아니어도 OK, 주차, 착석 인원</li>
+        <li>결과 : 일요일 오후로 보니 둘 다 지켜졌어요 → 더채플앳청담 커티지홀</li>
+      </ul>
+      <figure class="inline-figure inline-figure--shot"><div class="inline-figure__img"><img src="images/hall-criteria-example.png" alt="쪼맹네 동그라미 예시" loading="lazy" /></div></figure>
+
+      <h3 class="is-plain">제가 본 웨딩홀 견적</h3>
+      <ul class="vault-list">
+        <li><a href="#/post/wedding-hall-noble" data-link>노블발렌티 대치</a></li>
+        <li><a href="#/post/wedding-hall-apelgamo" data-link>아펠가모 선릉</a></li>
+        <li><a href="#/post/wedding-hall-mariage" data-link>마리아쥬스퀘어</a></li>
+        <li><a href="#/post/wedding-hall-chapel" data-link>더채플앳청담</a></li>
+      </ul>
+      <p class="vault-small">본 콘텐츠의 저작권은 @jjomaeng.2에게 있습니다. 무단 전재, 재배포 및 상업적 이용 시 저작권법에 따라 법적 책임을 물을 수 있습니다.</p>
+    `,
+    body: `
+      <p>결혼 준비하다<br />말도 안 하고 혼자 포기한 순간, 있으셨나요?</p>
+      <p>① 비쌀 것 같아서 후보에서 뺄 때<br />② '내 욕심인가' 싶어 말도 안 꺼낼 때<br />③ '다음에 얘기하자' 미룰 때<br />④ 이미 정한 걸 다시 꺼내기 미안할 때</p>
+      <p>모두 상대방을 생각해서<br />스스로 포기한 순간이에요.</p>
+      <p>제 1순위는 홀 분위기<br />예랑이 1순위는 견적</p>
+      <p>저희는 홀 4곳을 보고 나서야<br />이렇게 구분했어요.<br />✦ 포기 못 하는 것 : 홀 분위기 &amp; 예산<br />✦ 감수한 것 : 주차, 착석 인원</p>
+      <p>이 과정을 처음부터 해볼 수 있게<br />질문지로 정리했어요.<br />1순위가 달라도<br />서로의 기준이 겹치는 곳은 있더라고요.</p>
+    `,
+  },
+  {
     slug: "studio-1",
     locked: true, // 준비 중: 목록에 잠금으로만 표시
     category: "studio",
